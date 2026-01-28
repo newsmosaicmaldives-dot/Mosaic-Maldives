@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>News | Digital Magazine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+<h1>Digital Magazine</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="news.html">News</a>
+<a href="editions.html">Editions</a>
+<a href="about.html">About Us</a>
+</nav>
+</header>
+
+
+<section class="hero" style="background-image:url('https://images.unsplash.com/photo-1528605248644-14dd04022da1');">
+<div class="hero-text">
+<h2>Industry News</h2>
+<p>Latest updates from hospitality & tourism</p>
+</div>
+</section>
+
+
+<section class="content">
+<h2>Latest News</h2>
+<p>Stay informed with trends, events, and insights shaping the tourism and hospitality industries.</p>
+</section>
+
+
+<footer>© 2026 Digital Magazine</footer>
+</body>
+</html>
